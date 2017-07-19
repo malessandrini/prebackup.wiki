@@ -31,7 +31,7 @@ Nel riquadro "istantanea attuale" è mostrato il riepilogo dell'istantanea
 varie dimensioni calcolate per ogni directory e sottodirectory.
 La colonna "dim. file" mostra solo la dimensione dei file contenuti in
 un dato livello di una directory, senza le sottodirectory, mentre
-"dim. totale" è, foirse più interessante, la dimensione totale incluse tutte
+"dim. totale" è, forse più interessante, la dimensione totale incluse tutte
 le sottodirectory (si ignori per ora la colonna "differenza"). Qui la
 vista ad albero è ordinata per dimensione totale in ordine decrescente;
 è possibile cliccare sulle intestazioni di colonna per ordinare la
