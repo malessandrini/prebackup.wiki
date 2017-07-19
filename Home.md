@@ -4,19 +4,19 @@ Prebackup lets you scan "snapshots" of the directories you choose, and compare t
 
 The first thing to do is selecting the "root directories" we want to compute the size of:
 
-[[https://github.com/malessandrini/prebackup/blob/master/prebackup/docs/en/img01.png|alt=Selecting root directories]]
+[[images/en/img01.png|Selecting root directories]]
 
 Here we selected three directories, `/etc`, `/var/lib` and `/home/michele`:
 
-[[https://github.com/malessandrini/prebackup/blob/master/prebackup/docs/en/img02.png|alt=Selecting root directories]]
+[[images/en/img02.png|Selecting root directories]]
 
 Now you can scan a snapshot of your root directories:
 
-[[https://github.com/malessandrini/prebackup/blob/master/prebackup/docs/en/img03.png|alt=Scanning a new snapshot]]
+[[images/en/img03.png|Scanning a new snapshot]]
 
 This will take a while, in the end you have something like this:
 
-[[https://github.com/malessandrini/prebackup/blob/master/prebackup/docs/en/img04.png|alt=Main window]]
+[[images/en/img04.png|Main window]]
 
 In the "Current snapshot" box you can see the snapshot's summary (date and total size). In the tree view you can see the various sizes computed for each directory and subdirectory. The "file size" column lists the size of only the files contained in that directory's level, without subdirectories, while the "total size", more interesting, is the size of that directory with all its subdirectories (ignore the "diff size" for now). Here the tree is sorted by total size in descending order; click on the various headers to select the sorting you want.
 
