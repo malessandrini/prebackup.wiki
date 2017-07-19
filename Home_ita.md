@@ -10,12 +10,12 @@ la selezione di directory che si vogliono facciano parte del backup.
 La prima operazione da fare è selezionare le directory principali, o
 "radici", di cui si vuole calcolare la dimensione:
 
-[[images/it/img01.png|Selezione delle directory principali]
+[[images/it/img01.png|Selezione delle directory principali]]
 
 Nell'esempio sono state selezionate tre directory, `/etc`, `/var/lib`
 e `/home/michele`:
 
-[[images/it/img02.png|Selezione delle directory principali]
+[[images/it/img02.png|Selezione delle directory principali]]
 
 Ora è possibile creare un'istantanea delle directory principali:
 
