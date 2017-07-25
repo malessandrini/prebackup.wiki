@@ -55,10 +55,10 @@ exclude some directories from the computation of the total size
 (and later from your backup.)
 
 Currently Prebackup ignores a directory (and all its subdirectories) if it
-contains a file named exactly `_nobackup_`. It can be empty, but must be
-a file and not a subdirectory. In the future this may be configurable,
-but for now just create such a file to tag a directory to be excluded
-from the computation.
+contains a file with a given name. The default name is `.nobackup`,
+but you can configure it with "Snapshot -> Set exclusion file tag"
+(you will be asked the first time).
+It can be an empty file, but it must be a file and not a subdirectory.
 
 To see the changes after tagging one or more directories like that,
 re-scan a snapshot and check what's changed in the relevant places.

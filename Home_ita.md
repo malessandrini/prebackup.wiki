@@ -60,10 +60,10 @@ escludere alcune directory dal calcolo della dimensione totale
 (e successivamente dal backup).
 
 Attualmente Prebackup ignora una directory (e tutte le sue sottodirectory)
-se questa contiene un file chiamato esattamente `_nobackup_`. Può essere vuoto,
-ma deve essere un file e non una sottodirectory. In futuro questo potrebbe
-diventare configurabile, ma per adesso è sufficiente creare un tale file
-per etichettare una directory come esclusa dal conteggio.
+se questa contiene un file con un determinato nome. Il nome predefinito
+è `.nobackup`, ma si può configurare tramite "Istantanea -> Imposta file
+di esclusione" (verrà chiesto la prima volta).
+Tale file può essere vuoto, ma deve essere un file e non una sottodirectory.
 
 Per vedere i cambiamenti dopo aver escluso una o più directory con
 tale metodo, si può riscansionare una nuova istantanea e verificare
