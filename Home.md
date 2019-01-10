@@ -26,12 +26,12 @@ This will take a while. In the end you'll have something like this:
 [[images/en/img04.png|Main window]]
 
 In the "Current snapshot" box you can see the snapshot's summary
-(date and total size.) In the tree view you can see the various sizes
+(date and total size). In the tree view you can see the various sizes
 computed for each directory and subdirectory. The "file size" column
 lists the size of only the files contained in that directory's level,
 without subdirectories, while the "total size", more interesting, is
 the size of that directory with all of its subdirectories (ignore the
-"diff. size" column for now.) Here the tree is sorted by total size
+"diff. size" column for now). Here the tree is sorted by total size
 in descending order; click on the various headers to select the
 sorting you like.
 
@@ -50,9 +50,9 @@ saved one. Snapshots are typically saved in `~/.config/prebackup/`.
 If you backup whole directories like that, you'll likely end up with
 a huge backup, including many files that don't need to be there (remember,
 this is not a backup program! We're talking about the actual backup
-program you execute elsewhere.) So it's very likely that you want to
+program you execute elsewhere). So it's very likely that you want to
 exclude some directories from the computation of the total size
-(and later from your backup.)
+(and later from your backup).
 
 Currently Prebackup ignores a directory (and all its subdirectories) if it
 contains a file with a given name. The default name is `.nobackup`,

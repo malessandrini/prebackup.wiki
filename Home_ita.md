@@ -5,7 +5,7 @@ scelte, e confrontarle tra di loro. Un'istantanea contiene soltanto
 le informazioni sulle dimensioni di ogni directory e sottodirectory,
 e il suo scopo è tenere traccia della dimensione totale dei dati di
 cui si vuole eseguire il backup, confrontandola nel tempo per controllare
-la selezione di directory che si vogliono facciano parte del backup.
+la selezione di directory che si vuole facciano parte del backup.
 
 La prima operazione da fare è selezionare le directory principali, o
 "radici", di cui si vuole calcolare la dimensione:
