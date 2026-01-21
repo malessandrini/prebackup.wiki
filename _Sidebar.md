@@ -1,3 +1,3 @@
-[[images/en/en.png]] [[English|Home]]
+[[images/en/en.png|eng]] [[English|Home]]
 
-[[images/it/it.png]] [[Italiano|Home_ita]]
+[[images/it/it.png|ita]] [[Italiano|Home_ita]]
